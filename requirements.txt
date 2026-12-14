@@ -1,0 +1,13 @@
+scapy
+requests
+dnspython
+python-dotenv
+pandas
+numpy
+scikit-learn
+joblib
+matplotlib
+flask
+geoip2
+pytest
+ruff
